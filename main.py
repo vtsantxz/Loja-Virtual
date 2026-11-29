@@ -137,14 +137,9 @@ def finalizar_compra():
     historico_vendas.append(venda)
     print("Compra finalizada! Valor a pagar: R$ ", historico_vendas)
 
+    carrinho.clear()
+    visualizar_carrinho()
 
-
-
-
-
-
-
-     
 
 tela_carrinho = tk.Frame(area_principal, bg="#F1F5F9")
 
